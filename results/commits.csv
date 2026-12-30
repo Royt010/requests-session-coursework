@@ -1,0 +1,12 @@
+sha,author_date,year,subject,session_kind,session_paths,test_path_count,test_paths
+60ea7f0c2def461a9ddc20e7af0fc90b68dbe0de,2020-12-08T18:37:18+01:00,2020,#5677: Rebuild proxies on Session#send,file_change,requests/sessions.py,1,tests/test_requests.py
+99b3b492418d0751ca960178d274f89805095e4c,2021-11-24T11:21:01-08:00,2021,Refactor rebuild_proxies to allow proxy resolution (#5924),file_change,requests/sessions.py,1,tests/test_requests.py
+79c4a017fe341fb989d3a7876cf4e44b87601b58,2022-02-25T11:25:20-07:00,2022,Fix environment CA Bundle resolution,file_change,requests/sessions.py,1,tests/test_requests.py
+8bce583b9547c7b82d44c8e97f37cf9a16cbe758,2022-03-25T10:50:33-06:00,2022,"Farewell, sweet Concorde!",file_change,requests/sessions.py,4,tests/compat.py | tests/test_requests.py | tests/test_utils.py | tests/testserver/server.py
+2a6f290bc09324406708a4d404a88a45d848ddf9,2022-04-29T13:16:58-06:00,2022,Add automatic code formatting to Requests (#6095),file_change,requests/sessions.py,12,tests/__init__.py | tests/compat.py | tests/conftest.py | tests/test_help.py | tests/test_hooks.py | tests/test_lowlevel.py | tests/test_requests.py | tests/test_structures.py | tests/test_testserver.py | tests/test_utils.py | tests/testserver/server.py | tests/utils.py
+74ea7cf7a6a27a4eeb2ae24e162bcc942a6706d5,2023-05-22T08:08:57-07:00,2023,Merge pull request from GHSA-j8r2-6x86-q33q,file_change,requests/sessions.py,1,tests/test_requests.py
+6e5b15d542a4e85945fd72066bb6cecbc3a82191,2023-05-22T08:36:22-07:00,2023,Fix linting issues,file_change,requests/sessions.py,1,tests/test_requests.py
+fecf3dc472ddc78e20e96ea0b18e1589110c1d5e,2023-07-30T09:01:42+08:00,2023,add docstring parameter `hooks` (#6456),file_change,requests/sessions.py,0,
+8112fcc7beb15e1cdc66180c10a3290174866828,2023-08-12T12:03:10-07:00,2023,Pre commit update (#6498),file_change,requests/sessions.py,1,tests/test_requests.py
+d63e94f552ebf77ccf45d97e5863ac46500fa2c7,2023-08-13T14:46:13-07:00,2023,Move to src directory (#6506),path_move_only,requests/sessions.py | src/requests/sessions.py,0,
+d58d8aa2f45c3575268d6d5250745ef69f9cf8b7,2025-07-17T19:09:19-07:00,2025,docs: clarify timeout parameter uses seconds in Session.request (#6994),file_change,src/requests/sessions.py,0,

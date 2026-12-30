@@ -1,0 +1,12 @@
+{
+  "start_ref": "v2.25.1",
+  "end_ref": "v2.32.5",
+  "start_sha": "c2b307dbefe21177af03f9feb37181a89a799fcc",
+  "end_sha": "b25c87d7cb8d6a18a37fa12442b5f883f9e41741",
+  "all_non_merge": 268,
+  "session_commits": 11,
+  "file_changes": 10,
+  "path_moves": 1,
+  "with_tests": 8,
+  "file_changes_with_tests": 8
+}

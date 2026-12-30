@@ -1,0 +1,35 @@
+{
+  "requests": "2.25.1",
+  "python": "3.12.16",
+  "dependencies": {
+    "urllib3": "1.26.20",
+    "certifi": "2025.8.3",
+    "idna": "2.10",
+    "chardet": "4.0.0"
+  },
+  "tests_run": 3,
+  "successful": true,
+  "observations": {
+    "cookie": {
+      "set_status": 200,
+      "same_status": 200,
+      "other_status": 200,
+      "same_session": "course=session",
+      "new_session": ""
+    },
+    "ca_setting": {
+      "empty_environment": "/course-fixtures/session-ca.pem",
+      "with_bundle": "/course-fixtures/env-ca.pem"
+    },
+    "redirect": {
+      "disabled_status": 302,
+      "disabled_location": "/target",
+      "disabled_history": [],
+      "default_status": 200,
+      "default_history": [
+        302
+      ],
+      "default_body": "target"
+    }
+  }
+}
